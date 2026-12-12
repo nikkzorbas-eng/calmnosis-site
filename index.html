@@ -245,10 +245,12 @@ a.film{text-decoration:none;color:inherit;display:block}
 .release-meta{margin:26px 0 34px;font-size:19px;line-height:1.9;color:var(--mute)}
 .release-meta b{color:var(--champagne);font-weight:500}
 .release-copy .btn{letter-spacing:.16em}
+.release-buttons{display:flex;gap:14px;flex-wrap:wrap}
 @media(max-width:880px){
   .release-grid{grid-template-columns:1fr;gap:42px;text-align:center}
   .release-grid .portrait{max-width:420px;width:100%;margin:0 auto}
   .release-copy .eyebrow{text-align:center}
+  .release-buttons{justify-content:center}
 }
 @media(max-width:520px){.release-copy .btn{font-size:11px;letter-spacing:.12em;padding:13px 20px;white-space:normal}}
 /* ---------- final cta / footer ---------- */
@@ -514,20 +516,23 @@ footer .ftag{margin-top:10px;font-style:italic;color:var(--gold);font-size:18px}
   </div>
 </section>
 
-<!-- FEEL THE SOUND — VINYL & CD -->
+<!-- FEEL THE SOUND — DIGITAL, CD & VINYL -->
 <section id="vinyl">
   <div class="wrap">
     <div class="release-grid">
       <div class="portrait albumphoto">
-        <img src="feel-the-sound-cover.jpg" alt="FEEL THE SOUND — CALMNOSIS NEUROJAZZ™ album cover, on vinyl and CD" width="1000" height="1000" loading="lazy">
+        <img src="feel-the-sound-cover.jpg" alt="FEEL THE SOUND — CALMNOSIS NEUROJAZZ™ album cover, on digital, CD and vinyl" width="1000" height="1000" loading="lazy">
       </div>
       <div class="release-copy">
         <div class="eyebrow">Take the Sound Home</div>
         <h2>FEEL THE SOUND</h2>
-        <div class="release-formats">On vinyl and CD</div>
+        <div class="release-formats">Digital &middot; CD &middot; Vinyl</div>
         <p class="release-line">Some music you hear. This, you feel.</p>
-        <p class="release-meta">12 tracks &middot; 41:09<br><b>CD $15.90</b> &middot; <b>Vinyl $38.90</b></p>
-        <a class="btn btn-gold" href="https://elasticstage.com/calmnosis/releases/feel-the-sound-album">Order on elasticStage &rarr;</a>
+        <p class="release-meta">12 tracks &middot; 41:09<br><b>Digital Listening Edition $19</b> &middot; <b>CD $15.90</b> &middot; <b>Vinyl $38.90</b></p>
+        <div class="release-buttons">
+          <a class="btn btn-ghost" href="https://shop.calmnosis.com/products/feel-the-sound-the-exclusive-listening-edition">Digital Edition</a>
+          <a class="btn btn-gold" href="https://elasticstage.com/calmnosis/releases/feel-the-sound-album">CD &amp; Vinyl &rarr;</a>
+        </div>
       </div>
     </div>
   </div>
