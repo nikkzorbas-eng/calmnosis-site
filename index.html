@@ -231,6 +231,26 @@ a.film{text-decoration:none;color:inherit;display:block}
 .about-links{margin-top:26px;font-size:19px;line-height:2}
 .about-links a{color:var(--champagne);border-bottom:1px solid rgba(216,178,106,.35)}
 .about-links a:hover{color:var(--pale)}
+/* ---------- vinyl & cd ---------- */
+#vinyl{background:linear-gradient(180deg,var(--bg),#070b1c 50%,var(--bg))}
+.release-grid{
+  display:grid;grid-template-columns:400px 1fr;gap:56px;align-items:center;
+  max-width:980px;margin:0 auto;
+}
+.release-grid .portrait{box-shadow:0 28px 70px rgba(0,0,0,.6),0 0 0 1px rgba(216,178,106,.2),0 0 46px rgba(216,178,106,.18)}
+.release-copy .eyebrow{text-align:left}
+.release-copy h2{font-size:clamp(32px,5vw,48px);color:var(--pale);margin:16px 0 10px;line-height:1.12}
+.release-formats{font-family:"Cinzel",serif;font-size:13px;letter-spacing:.3em;color:var(--gold);text-transform:uppercase}
+.release-line{margin-top:26px;font-size:clamp(23px,3vw,29px);font-style:italic;color:var(--ivory);line-height:1.4}
+.release-meta{margin:26px 0 34px;font-size:19px;line-height:1.9;color:var(--mute)}
+.release-meta b{color:var(--champagne);font-weight:500}
+.release-copy .btn{letter-spacing:.16em}
+@media(max-width:880px){
+  .release-grid{grid-template-columns:1fr;gap:42px;text-align:center}
+  .release-grid .portrait{max-width:420px;width:100%;margin:0 auto}
+  .release-copy .eyebrow{text-align:center}
+}
+@media(max-width:520px){.release-copy .btn{font-size:11px;letter-spacing:.12em;padding:13px 20px;white-space:normal}}
 /* ---------- final cta / footer ---------- */
 .final{
   text-align:center;padding:120px 24px;
@@ -490,6 +510,25 @@ footer .ftag{margin-top:10px;font-style:italic;color:var(--gold);font-size:18px}
     <p style="text-align:center;margin-top:22px;color:#b9b3a4;font-size:.95rem;letter-spacing:.04em">FEEL THE SOUND &middot; SYNAPTIC FLOW &middot; AURELIA &middot; LIQUID LIGHT &middot; SPHEROSOPHY &middot; ENTER THE SIGNAL &middot; NEURAL PULSE &middot; HYPNOTIC SOUND RESET &middot; INNER TIDE</p>
     <div class="ctas" style="justify-content:center;margin-top:26px">
       <a class="btn btn-gold" href="https://www.youtube.com/@Calmnosis/live">Open the Station on YouTube</a>
+    </div>
+  </div>
+</section>
+
+<!-- FEEL THE SOUND — VINYL & CD -->
+<section id="vinyl">
+  <div class="wrap">
+    <div class="release-grid">
+      <div class="portrait albumphoto">
+        <img src="feel-the-sound-cover.jpg" alt="FEEL THE SOUND — CALMNOSIS NEUROJAZZ™ album cover, on vinyl and CD" width="1000" height="1000" loading="lazy">
+      </div>
+      <div class="release-copy">
+        <div class="eyebrow">Take the Sound Home</div>
+        <h2>FEEL THE SOUND</h2>
+        <div class="release-formats">On vinyl and CD</div>
+        <p class="release-line">Some music you hear. This, you feel.</p>
+        <p class="release-meta">12 tracks &middot; 41:09<br><b>CD $15.90</b> &middot; <b>Vinyl $38.90</b></p>
+        <a class="btn btn-gold" href="https://elasticstage.com/calmnosis/releases/feel-the-sound-album">Order on elasticStage &rarr;</a>
+      </div>
     </div>
   </div>
 </section>
